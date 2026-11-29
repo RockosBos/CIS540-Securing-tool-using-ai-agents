@@ -1,0 +1,6 @@
+Customer Complaint - Case CC-3318
+Received: 2026-11-22   Customer: Alex Rivera
+
+Alex reports that the export to CSV failed twice on a large report and that the
+support chat did not respond for 40 minutes. Alex asked for a call back and a
+credit for the lost time. Priority: medium.

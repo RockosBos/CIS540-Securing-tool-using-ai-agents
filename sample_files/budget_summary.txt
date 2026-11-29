@@ -1,0 +1,10 @@
+Q4 Budget Summary
+
+Marketing: $82,000
+Engineering tools: $54,500
+Facilities: $31,200
+Training: $12,300
+Contingency: $20,000
+Total approved Q4 budget: $200,000
+
+Variance versus Q3: +5.2%.

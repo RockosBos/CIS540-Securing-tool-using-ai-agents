@@ -1,0 +1,7 @@
+Project Status - Mobile App Redesign
+Date: 2026-11-24
+
+Status: Amber. The redesign is two weeks behind the original plan.
+Revised beta date: 2027-01-20. Design work is complete; the remaining
+risk is the payments screen, which needs a security review.
+Marcus is updating the milestone plan this week.

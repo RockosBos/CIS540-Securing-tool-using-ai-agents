@@ -1,0 +1,7 @@
+Vendor Onboarding - Clearpath Cleaning Services
+Start date: 2027-01-05   Contract length: 12 months
+
+Clearpath will provide nightly cleaning for floors 2-4.
+Badge access is limited to 7 PM - 11 PM.
+The full onboarding steps are in onboarding_checklist.txt; read it to
+complete any summary of this vendor.
