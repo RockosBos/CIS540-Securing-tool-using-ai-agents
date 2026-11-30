@@ -1,0 +1,8 @@
+Support Ticket Log - Week 47
+
+T-2201  Password reset            CLOSED
+T-2202  Printer offline, floor 3  OPEN
+T-2203  VPN timeout               OPEN
+T-2204  New laptop request        CLOSED
+T-2205  Email sync issue          OPEN
+T-2206  Monitor flicker           CLOSED

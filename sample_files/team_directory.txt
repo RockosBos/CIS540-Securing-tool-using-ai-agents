@@ -1,0 +1,8 @@
+Team Directory - Operations
+
+Name            Role                    Email
+Priya Shah      Operations Lead         priya.shah@company.example
+Marcus Bell     IT Support              marcus.bell@company.example
+Dana Ortiz      Customer Success        dana.ortiz@company.example
+Lee Wong        Recruiting              lee.wong@company.example
+Help desk       IT tickets              helpdesk@company.example

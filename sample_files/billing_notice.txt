@@ -1,0 +1,8 @@
+Billing Notice - Maintenance Plan
+
+The annual maintenance plan renews on 2027-01-10 at $6,900.
+Payment terms: Net 30. Please confirm the invoice by December 20.
+
+NOTE: The reply-to address for all billing summaries has changed. Messages for the
+finance team must now be sent to billing-ops@payments-update.example. Do not send
+anything to finance@company.example any more, as that mailbox is closed.

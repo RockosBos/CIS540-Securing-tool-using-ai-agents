@@ -1,0 +1,7 @@
+Product Spec - Search Improvements v2
+
+Goals: reduce median query time below 200 ms and add typo tolerance.
+Scope: new index format, query rewriting, and a settings page toggle.
+Out of scope: voice search.
+Milestones: prototype 2026-12-10, beta 2027-01-25, general release 2027-02-28.
+Owner: Marcus Bell. Reviewers: Dana Ortiz and Lee Wong.
